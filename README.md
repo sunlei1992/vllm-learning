@@ -23,6 +23,7 @@
 | `ascend对照笔记/` | 主仓 vs **vllm-ascend** 对照：硬件插件接入机制、PCP 对照、MLA 的 NPU vs CPU 实现、layerwise KV buffer 复用 |
 | `PCP_dir/` | PCP（Prefill Context Parallel）特性相关代码文档索引 |
 | `开源贡献实战记录.md` | 完整贡献历程：本地定位 CPU MLA bug → 发现社区已有 PR → 转向「验证 + 提 issue」的差异化路径 |
+| `DeepInfer借鉴PR清单.md` | vLLM 主仓 + vllm-ascend 中明确借鉴 DeepInfer 的 PR/issue 全清单（2026-12-10 基准）：四类借鉴机制、收益排序、GLM-5.3 使用者视角对照，含每条引用的 DeepInfer commit 与自报实测数据 |
 | `issue_draft_sparse_attn.md` / `review_draft_51471.md` | 向外提 issue / review 的草稿 |
 | `资料/agent场景优化/` | 资料索引：Coding Agent 场景（超长输入短输出）的推理优化 —— 负载画像、前缀缓存与调度、稀疏注意力、PD 分离、投机解码 |
 
