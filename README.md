@@ -15,6 +15,7 @@
 
 | 文件 | 内容 |
 |---|---|
+| [SemiAnalysis 新手测试指南](wiki/SemiAnalysis/README.md) | 从一次聊天请求到 AgentX 短测、读数和 H200 对标 |
 | `环境搭建记录.md` | macOS 从零搭建：uv / cmake / Python 3.12 / 源码编译 / 全部踩坑与排查表 |
 | `git使用指南.md` | git 用法 + **国内网络方案**（github.com 直连不通 → gh-proxy 代理、gitee 镜像、SSH 可用） |
 | `git考古方法.md` | 用 git 历史考古代码演进的方法（blame / log -p / worktree） |
